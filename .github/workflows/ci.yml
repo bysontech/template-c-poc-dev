@@ -3,32 +3,23 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
-  ci:
+  docs-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
 
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          cache: "npm"
-
-      - name: Install
-        run: npm ci
-
-      - name: Lint
-        run: npm run lint
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Test
-        run: npm test
-
-      - name: Build
-        run: npm run build
+      - name: Check markdown files exist
+        run: |
+          echo "Checking required docs..."
+          test -f README.md
+          test -f docs/promotion_criteria.md
+          test -f docs/migration_b_to_c.md
+          test -f docs/repository_contract.md
+          test -f docs/auth_contract.md
+          test -f docs/decision_log.md
+          echo "All required docs exist."

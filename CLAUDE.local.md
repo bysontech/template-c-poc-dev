@@ -1,29 +1,33 @@
-# Project-local Rules (EDIT THIS PER PROJECT)
+# Project-local Rules
 
 ## Project identity
-- Project: __PROJECT_NAME__
-- Repo: __REPO_URL__
-- Owner/Brand: __BRAND__
+- Project: template-c-poc-dev
+- Repo: bysontech/template-c-poc-dev
+- Owner/Brand: BysonTech
 
 ## Tech stack (brief)
-- __STACK_SUMMARY__
+- Design-only (no implementation)
+- Promotion target blueprint for Template B -> C
+- Documents the "upgrade path" when a client-side PWA (Template B) needs server capabilities
 
 ## Allowed change areas
-- Safe paths: __SAFE_PATHS__
-- Avoid paths (touch only if asked): __NO_TOUCH_PATHS__
+- Safe paths: README.md, docs/, .github/, scripts/
+- Avoid paths: (none - this repo has no application code)
 
 ## Commands (must be accurate)
-- Install: __INSTALL_CMD__
-- Lint: __LINT_CMD__
-- Typecheck: __TYPECHECK_CMD__
-- Test: __TEST_CMD__
-- Build: __BUILD_CMD__
+- Install: N/A
+- Lint: N/A
+- Typecheck: N/A
+- Test: N/A
+- Build: N/A
 
 ## Definition of Done
-- CI passes
-- No secrets added
-- PR includes summary + how-to-test
-- Docs updated if behavior changes
+- docs の整備が完了している
+- B->C 昇格の判断基準が明確である
+- 差し替えポイント（データ層・認証）の契約が文書化されている
+- 技術選定は「候補」として記載し、確定していないこと
 
 ## Notes
-- __PROJECT_NOTES__
+- このリポは実装コードを持たない。設計・運用の型を固定するためのもの
+- テンプレCは"常用しない"。BからCへの昇格が必要になったときだけ参照する
+- 技術選定（Supabase/Firebase/D1等）の確定はこのリポでは行わない

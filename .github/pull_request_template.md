@@ -1,23 +1,19 @@
 ## Summary
-- 
+
+-
 
 ## Why
-- 
 
-## How to test
-- [ ] __INSTALL_CMD__
-- [ ] __LINT_CMD__
-- [ ] __TYPECHECK_CMD__
-- [ ] __TEST_CMD__
-- [ ] __BUILD_CMD__
-- Manual:
-  - 
+-
 
-## Risks / Rollback
-- Risks:
-- Rollback plan:
+## Changes
+
+- [ ] docs/ 配下のドキュメント更新
+- [ ] README.md の更新
+- [ ] decision_log.md への記録（該当する場合）
 
 ## Checklist
+
 - [ ] No secrets added
 - [ ] Scope is minimal
-- [ ] Docs updated if behavior changed
+- [ ] ドキュメントの内容が一貫している
